@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soporte — AirScope</title>
+  <meta name="description" content="Soporte de AirScope: preguntas frecuentes y contacto directo." />
+  <style>
+    :root {
+      --bg: #000000; --surface: #101318; --border: #1F2530; --ink: #F5F7FA;
+      --muted: #8B95A5; --accent: #4DA3FF; --accent-soft: #0E2238;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    .top { background: radial-gradient(ellipse at top, #0B1A2E 0%, #000 75%); padding: 48px 24px; }
+    .top .wrap { max-width: 760px; margin: 0 auto; }
+    .top a.back { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .top a.back:hover { color: var(--accent); }
+    .top h1 { font-size: 30px; font-weight: 800; margin: 14px 0 6px; letter-spacing: -0.4px; }
+    .top p { color: var(--muted); font-size: 15px; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    main { padding: 40px 0 64px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 32px 30px; margin-bottom: 18px; }
+    h2 { font-size: 19px; margin: 0 0 10px; color: var(--accent); }
+    h3 { font-size: 16px; margin: 20px 0 6px; color: var(--ink); }
+    h3:first-of-type { margin-top: 0; }
+    p, li { color: #C4CBD6; font-size: 15.5px; }
+    p { margin-bottom: 10px; }
+    a { color: var(--accent); }
+    .cta { display: inline-block; margin-top: 8px; padding: 12px 22px; border-radius: 999px; background: var(--accent-soft); border: 1px solid #1B3A5C; color: var(--accent); text-decoration: none; font-weight: 600; font-size: 15px; }
+    footer { border-top: 1px solid var(--border); padding: 28px 24px 44px; text-align: center; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="back" href="index.html">← AirScope</a>
+      <h1>Soporte</h1>
+      <p>¿Necesitas ayuda con AirScope? Aquí resolvemos lo más común.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="card">
+        <h2>Preguntas frecuentes</h2>
+
+        <h3>No encuentro mi vuelo</h3>
+        <p>Busca por número de vuelo con el código de la aerolínea, por ejemplo <strong>AA100</strong> o <strong>AM58</strong>. La información proviene de datos públicos ADS-B: si la aeronave aún no despega o vuela por una zona con poca cobertura, puede tardar en aparecer o no mostrar posición en vivo.</p>
+
+        <h3>No me llegan las alertas</h3>
+        <p>Verifica que las notificaciones de AirScope estén permitidas en Ajustes → Notificaciones de tu iPhone, y que estés siguiendo el vuelo dentro de la App. Las alertas disponibles hoy notifican el despegue y el aterrizaje.</p>
+
+        <h3>La posición del avión se ve desfasada</h3>
+        <p>La cobertura ADS-B varía por región y sobre el océano. La App muestra la última posición conocida; en zonas de baja cobertura la actualización puede demorar.</p>
+
+        <h3>¿Necesito una cuenta?</h3>
+        <p>No. AirScope funciona sin registro, sin anuncios y sin recolección de datos personales. Consulta el <a href="privacidad.html">aviso de privacidad</a>.</p>
+      </div>
+
+      <div class="card">
+        <h2>Contacto directo</h2>
+        <p>Si tu problema no está aquí, escríbenos y te respondemos lo antes posible. Incluye el número de vuelo y una captura si es posible.</p>
+        <a class="cta" href="mailto:rikardomanjarrez@gmail.com?subject=Soporte%20AirScope">Escribir a soporte</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Inicio</a> · <a href="privacidad.html">Privacidad</a> · © 2026 AirScope — elevenbrands</p>
+  </footer>
+</body>
+</html>

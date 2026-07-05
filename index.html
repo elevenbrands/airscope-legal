@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AirScope — Sigue tu vuelo en tiempo real</title>
+  <meta name="description" content="AirScope: la forma más limpia y rápida de seguir un vuelo en tiempo real desde tu iPhone. Sin anuncios, sin registro, sin distracciones." />
+  <style>
+    :root {
+      --bg: #000000; --surface: #101318; --border: #1F2530; --ink: #F5F7FA;
+      --muted: #8B95A5; --accent: #4DA3FF; --accent-soft: #0E2238;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    .hero { padding: 80px 24px 56px; text-align: center; background: radial-gradient(ellipse at top, #0B1A2E 0%, #000 65%); }
+    .hero .logo { font-size: 44px; }
+    .hero h1 { font-size: 40px; font-weight: 800; letter-spacing: -0.8px; margin: 14px 0 10px; }
+    .hero p { color: var(--muted); font-size: 17px; max-width: 560px; margin: 0 auto; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    main { padding: 40px 0 64px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px 22px; }
+    .card h2 { font-size: 17px; margin-bottom: 6px; color: var(--accent); }
+    .card p { color: var(--muted); font-size: 14.5px; }
+    .links { margin-top: 36px; text-align: center; }
+    .links a { display: inline-block; margin: 6px 8px; padding: 12px 22px; border-radius: 999px; background: var(--accent-soft); border: 1px solid #1B3A5C; color: var(--accent); text-decoration: none; font-weight: 600; font-size: 15px; }
+    footer { border-top: 1px solid var(--border); padding: 28px 24px 44px; text-align: center; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="logo">✈️</div>
+    <h1>AirScope</h1>
+    <p>La forma más limpia y rápida de seguir un vuelo en tiempo real desde tu iPhone. Sin anuncios, sin registro, sin distracciones.</p>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="grid">
+        <div class="card">
+          <h2>Mapa en vivo</h2>
+          <p>La posición del avión en tiempo real, con altitud, velocidad, origen, destino y trayectoria en una sola pantalla.</p>
+        </div>
+        <div class="card">
+          <h2>Alertas de vuelo</h2>
+          <p>Recibe una notificación en cuanto tu vuelo despega y en cuanto aterriza.</p>
+        </div>
+        <div class="card">
+          <h2>Privacidad primero</h2>
+          <p>Sin cuentas y sin recolección de datos personales. Tu ubicación nunca se envía a nuestros servidores.</p>
+        </div>
+      </div>
+      <div class="links">
+        <a href="privacidad.html">Aviso de privacidad</a>
+        <a href="soporte.html">Soporte</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p><a href="privacidad.html">Privacidad</a> · <a href="soporte.html">Soporte</a> · © 2026 AirScope — elevenbrands</p>
+  </footer>
+</body>
+</html>
